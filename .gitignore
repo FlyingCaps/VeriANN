@@ -1,0 +1,7 @@
+/build*/
+/.veriann-cache/
+/accuracy/.veriann-cache/
+/datasets/
+/accuracy/accuracy
+test_results_summary_*.txt
+__pycache__/
