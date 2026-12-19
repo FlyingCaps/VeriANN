@@ -5,7 +5,7 @@ SIFT          1.0M     128          8       1       64           18
 MS-MARCO-Sub  2.5M     384         16       2       32           18
 MS-MARCO      8.8M     384         16       2       64           19
 
-Plaintext sweep settings (projection width mean / standard deviation):
-SIFT: 240 / 0. MS-MARCO-Sub: 0.765 / 0.
+Projection widths for the plaintext sweep:
+SIFT: 240. MS-MARCO-Sub: 0.765.
 For full MS-MARCO, supply the width used to construct the index.
 The submitted table specifies the index dimensions and search budget only.
