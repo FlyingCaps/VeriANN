@@ -8,4 +8,4 @@ MS-MARCO      8.8M     384         16       2       64           19
 Projection widths for the plaintext sweep:
 SIFT: 240
 MS-MARCO-Sub: 0.765
-Full MS-MARCO: 0.765 (recorded plaintext rerun)
+Full MS-MARCO: 0.765
